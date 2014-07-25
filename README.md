@@ -11,13 +11,14 @@ How to use it
 * Start from the center of the circle
 * Recognize the first dominant note (can be different for the head, body or tail)
 * From there locate what is the sub taste by going to the exterior of the circle
- 
+
 
 Language
 -----
 
 This document is in english, if you want to add another language, feel free to contribute !
 
+![Alt text](/../master/Flavors_english_small.png?raw=true "Tea flavors in English")
 
 Feedback
 -----
@@ -49,7 +50,7 @@ You are free to:
     Adapt — remix, transform, and build upon the material
 
     The licensor cannot revoke these freedoms as long as you follow the license terms.
-    
+
 Under the following terms:
 
     Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
